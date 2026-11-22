@@ -1,93 +1,90 @@
 {
   "_readme": "Sunday Bulletin (harlemtemple-announcements.netlify.app/bulletin/). Rewritten each Sunday from the Sunday program, in the program's own wording and order. Rules: PROGRAM-UPDATES.md on main.",
-  "date": "2026-11-15",
+  "date": "2026-11-22",
   "name": [
     "The Salvation Army",
     "Harlem Temple",
-    "Harvest Celebration"
+    "Worship Center"
   ],
   "service": [
     {
-      "item": "Preliminary Music",
-      "who": "Westbury & Harlem Temple Bands"
+      "item": "Preliminary",
+      "who": "HTC Band"
     },
     {
-      "item": "Video"
+      "item": "P&W"
     },
     {
-      "item": "Welcome",
-      "who": "Jason Barton"
+      "item": "Welcome and Prayer",
+      "who": "Captain Neekenson Fils-Aime"
     },
     {
-      "item": "Still Harvesting",
-      "song": "Bringing in the Sheaves",
-      "who": "Tyheem Gregg (Brownsville Corps; kids bring in baskets during song)"
+      "item": "Call to Worship",
+      "who": "CC Prince Passi"
     },
     {
-      "item": "Still Spoken",
-      "song": "The Lord of the Harvest",
-      "who": "MJ"
+      "item": "Opening Song",
+      "number": "#26/641",
+      "song": "Great is Thy Faithfulness",
+      "who": "SS Nicole Wright"
     },
     {
-      "item": "Still Hitting: Percussion Solo",
-      "who": "Ms. Amy Lee"
+      "item": "Prayer Period",
+      "song": "Turn Your Eyes Upon Jesus",
+      "who": "Captain JeanneElie Fils-Aime"
     },
     {
-      "item": "Still Acting",
-      "song": "Save Me a Seat",
-      "who": "Junior Drama Team"
+      "item": "Pastoral Prayer",
+      "who": "Captain JeanneElie Fils-Aime"
     },
     {
-      "item": "Zimbabweans Chorus"
+      "item": "World Service Offering/Tithes & Offering"
     },
     {
-      "item": "Still Touring: Special Selection",
-      "who": "Westbury Band"
+      "item": "Offertory",
+      "who": "HTC Band"
     },
     {
-      "item": "Still Praising: Praise and Worship with Offering"
+      "item": "Doxology",
+      "stand": true
     },
     {
-      "item": "Still Moving",
-      "who": "Harlem Temple Jr. Dance"
+      "item": "Announcements",
+      "who": "Captain Neekenson Fils-Aime"
     },
     {
-      "item": "Still Sharing",
-      "who": "Senior Drama Team"
+      "item": "Praise & Worship",
+      "who": "HTC Praise Team"
     },
     {
-      "item": "Devotional",
-      "who": "Lt. Col. Margaret Davis"
+      "item": "Scripture",
+      "scripture": "Psalm 111:4-10",
+      "who": "SS Judythe Burton"
     },
     {
-      "item": "Still Singing",
-      "song": "Harvest Miracles",
-      "who": "HTC Mass Chorus"
+      "item": "Morning Message from the Word",
+      "message": "You Are God’s Personal Concern",
+      "who": "Envoy Kenneth Burton"
     },
     {
-      "item": "Word of Thanks"
+      "item": "Time of Reflection"
     },
     {
-      "item": "Still Going",
-      "song": "Even When it Hurts",
-      "who": "Senior Dance Group"
-    },
-    {
-      "item": "Still Turning",
-      "song": "Turn it Up",
-      "who": "HTC Mass Timbrel"
+      "item": "Closing Song",
+      "number": "#795/385",
+      "song": "What A Friend We Have in Jesus",
+      "who": "SS Magrill Keto"
     },
     {
       "item": "Benediction",
-      "who": "Envoy Ken Burton"
+      "who": "SS Magrill Keto"
     }
   ],
   "events": [
-    "Christmas Concert December 20th tickets $10",
-    "Harvest - Today at 3pm",
-    "SET December 5th at 14th street at 5pm tickets $10",
-    "Watch Night service December 31",
-    "Annual Tea Party February 13, 2027"
+    "Christmas toy applications are now available. Please see Nicole right away to sign up.",
+    "Free Flu Shot, Tuesday, December 1, 9 AM to 5 PM except 12:30-1:30. Location: Gymnasium",
+    "Saturday December 5 GNY Music and Creative Arts Christmas program. 5:30 or 7:00 PM Tickets $10",
+    "Sunday December 20, Harlem Temple Young People Christmas Play. 3 PM at Harlem Hospital Auditorium. Tickets $10 Must be paid for in advance. Can be paid for online or at the Corps"
   ],
   "notes": [
     {
@@ -114,10 +111,6 @@
         {
           "name": "Junior Band",
           "time": "To be announced"
-        },
-        {
-          "name": "Men & Women ministry",
-          "time": "1st and 3rd Sunday of every month at 1:30pm"
         }
       ]
     },
@@ -144,7 +137,9 @@
           "time": "6:30PM"
         },
         {
-          "name": "Senior Rec Program"
+          "name": "Senior Rec Program",
+          "note": "In person",
+          "time": "10 AM"
         }
       ]
     },
@@ -164,6 +159,7 @@
       "items": [
         {
           "name": "Monday, Tuesday Thursday and Friday",
+          "note": "Beginning January 2027",
           "time": "9:30 a.m. - 11:30 a.m."
         }
       ]

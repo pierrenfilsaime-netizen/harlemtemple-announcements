@@ -1,6 +1,6 @@
 {
   "_readme": "Announcements screen content. Edit this on the data branch: the screen picks it up within about 10 minutes, no Netlify publish needed. Rules: PROGRAM-UPDATES.md on main. Media paths are relative to this file (media/...).",
-  "updated": "2026-11-14T19:45:00-05:00",
+  "updated": "2026-11-22",
   "services": [
     {
       "name": "Sunday School",
@@ -20,16 +20,7 @@
       "takeoverLine": "Welcome to worship. Please take your seats and silence your phones."
     }
   ],
-  "specialServices": [
-    {
-      "name": "Harvest Celebration",
-      "date": "2026-11-15",
-      "start": "3:00 PM",
-      "showWithinMinutes": 60,
-      "takeoverMinutes": 5,
-      "takeoverLine": "Welcome to the Harvest Celebration. Please take your seats and silence your phones."
-    }
-  ],
+  "specialServices": [],
   "week": [
     {
       "days": "Sun",
@@ -45,12 +36,6 @@
       "days": "Sun",
       "name": "Holiness Service",
       "start": "11:00 AM"
-    },
-    {
-      "days": "Sun",
-      "label": "1st & 3rd Sun",
-      "name": "Men & Women Ministry",
-      "start": "1:30 PM"
     },
     {
       "days": "Mon",
@@ -71,7 +56,9 @@
     },
     {
       "days": "Wed",
-      "name": "Senior Rec Program"
+      "name": "Senior Rec Program",
+      "start": "10:00 AM",
+      "note": "In person"
     },
     {
       "days": "Wed",
@@ -97,7 +84,7 @@
       "name": "Food Pantry",
       "start": "9:30 AM",
       "end": "11:30 AM",
-      "note": "By appointment only"
+      "note": "By appointment only · Beginning January 2027"
     },
     {
       "days": "Mon, Tue, Wed, Thu, Fri",
@@ -146,11 +133,21 @@
     {
       "type": "announcement",
       "theme": "navy",
-      "start": "2026-11-15",
-      "end": "2026-11-15",
+      "start": "2026-11-22",
+      "end": "2026-11-22",
       "duration": 14,
-      "kicker": "This Morning’s Message · Speaker",
-      "title": "Lt. Colonel Margaret Davis"
+      "kicker": "This Morning’s Message",
+      "title": "You Are God’s Personal Concern",
+      "rows": [
+        {
+          "when": "Speaker",
+          "what": "Envoy Kenneth Burton"
+        },
+        {
+          "when": "Scripture",
+          "what": "Psalm 111:4-10"
+        }
+      ]
     },
     {
       "type": "birthdays",
@@ -163,35 +160,34 @@
     },
     {
       "type": "flyer",
-      "media": "media/harvest-celebration-2026.jpg",
-      "end": "2026-11-15",
-      "duration": 15,
-      "kicker": "Today · Annual Harvest Celebration",
-      "title": "Still We Sow",
-      "date": "2026-11-15",
-      "time": "3:00 PM",
-      "body": "Guest speakers Lt. Colonels David & Margaret Davis."
-    },
-    {
-      "type": "flyer",
       "media": "media/christmas-toy-distribution.jpg",
       "end": "2026-12-19",
       "duration": 15,
       "kicker": "Christmas Toy Distribution",
       "title": "Applications Now Available",
-      "body": "Please see the Captains to sign up."
+      "body": "Please see Nicole right away to sign up."
     },
     {
       "type": "flyer",
       "media": "media/christmas-show-concert-2026.jpg",
       "end": "2026-12-20",
       "duration": 15,
-      "kicker": "Christmas Show & Concert",
+      "kicker": "Young People Christmas Play",
       "title": "What the Herd Heard",
       "date": "2026-12-20",
       "time": "3:00 PM",
-      "place": "540 Lenox Ave",
-      "body": "Tickets $10"
+      "place": "Harlem Hospital Auditorium",
+      "body": "Tickets $10. Must be paid for in advance."
+    },
+    {
+      "type": "announcement",
+      "theme": "red",
+      "date": "2026-12-01",
+      "end": "2026-12-01",
+      "kicker": "Save the Date",
+      "title": "Free Flu Shot",
+      "time": "9 AM to 5 PM, except 12:30-1:30",
+      "place": "Gymnasium"
     },
     {
       "type": "announcement",
@@ -199,8 +195,8 @@
       "end": "2026-12-05",
       "date": "2026-12-05",
       "kicker": "Save the Date",
-      "title": "SET",
-      "time": "5:00 PM",
+      "title": "GNY Music and Creative Arts Christmas Program",
+      "time": "5:30 or 7:00 PM",
       "place": "14th Street",
       "body": "Tickets $10"
     },
