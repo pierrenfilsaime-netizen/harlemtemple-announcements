@@ -1,6 +1,6 @@
 {
   "_readme": "Announcements screen content. Edit this on the data branch: the screen picks it up within about 10 minutes, no Netlify publish needed. Rules: PROGRAM-UPDATES.md on main. Media paths are relative to this file (media/...).",
-  "updated": "2026-11-22",
+  "updated": "2026-11-23",
   "services": [
     {
       "name": "Sunday School",
@@ -240,6 +240,13 @@
       "date": "2027-02-13",
       "time": "5:00 PM",
       "body": "$30 per person, $50 per couple. Dress to impress."
+    },
+    {
+      "type": "flyer",
+      "media": "media/star-lake-summer-camp-2027.jpg",
+      "start": "2026-11-23",
+      "end": "2027-07-30",
+      "duration": 15
     },
     {
       "type": "scripture",
