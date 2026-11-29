@@ -1,6 +1,6 @@
 {
   "_readme": "Announcements screen content. Edit this on the data branch: the screen picks it up within about 10 minutes, no Netlify publish needed. Rules: PROGRAM-UPDATES.md on main. Media paths are relative to this file (media/...).",
-  "updated": "2026-11-23",
+  "updated": "2026-11-29",
   "services": [
     {
       "name": "Sunday School",
@@ -36,6 +36,12 @@
       "days": "Sun",
       "name": "Holiness Service",
       "start": "11:00 AM"
+    },
+    {
+      "days": "Sun",
+      "name": "Men & Women ministry",
+      "start": "1:30 PM",
+      "note": "1st and 3rd Sunday of every month"
     },
     {
       "days": "Mon",
@@ -133,19 +139,19 @@
     {
       "type": "announcement",
       "theme": "navy",
-      "start": "2026-11-22",
-      "end": "2026-11-22",
+      "start": "2026-11-29",
+      "end": "2026-11-29",
       "duration": 14,
       "kicker": "This Morning’s Message",
-      "title": "You Are God’s Personal Concern",
+      "title": "Forgiveness",
       "rows": [
         {
           "when": "Speaker",
-          "what": "Envoy Kenneth Burton"
+          "what": "Lt. Jean Claude Patrice"
         },
         {
           "when": "Scripture",
-          "what": "Psalm 111:4-10"
+          "what": "Psalm 130:4"
         }
       ]
     },
@@ -165,7 +171,7 @@
       "duration": 15,
       "kicker": "Christmas Toy Distribution",
       "title": "Applications Now Available",
-      "body": "Please see Nicole right away to sign up."
+      "body": "Please see the Captains to sign up."
     },
     {
       "type": "flyer",

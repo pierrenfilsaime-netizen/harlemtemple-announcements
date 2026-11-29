@@ -1,6 +1,6 @@
 {
   "_readme": "Sunday Bulletin (harlemtemple-announcements.netlify.app/bulletin/). Rewritten each Sunday from the Sunday program, in the program's own wording and order. Rules: PROGRAM-UPDATES.md on main.",
-  "date": "2026-11-22",
+  "date": "2026-11-29",
   "name": [
     "The Salvation Army",
     "Harlem Temple",
@@ -20,29 +20,34 @@
     },
     {
       "item": "Call to Worship",
-      "who": "CC Prince Passi"
+      "who": "S.S. Jean can"
     },
     {
       "item": "Opening Song",
-      "number": "#26/641",
-      "song": "Great is Thy Faithfulness",
-      "who": "SS Nicole Wright"
+      "number": "#662/446",
+      "song": "Solid Rock",
+      "who": "LT Andremene Patrice"
     },
     {
       "item": "Prayer Period",
-      "song": "Turn Your Eyes Upon Jesus",
-      "who": "Captain JeanneElie Fils-Aime"
+      "song": "To worship you, leave",
+      "who": "Envoy Kenneth Burton"
+    },
+    {
+      "item": "Advent candle lighting",
+      "who": "Captain’s Fils Aime Family"
     },
     {
       "item": "Pastoral Prayer",
-      "who": "Captain JeanneElie Fils-Aime"
+      "who": "Envoy Kenneth Burton"
     },
     {
-      "item": "World Service Offering/Tithes & Offering"
+      "item": "World Service Offering/Tithes & Offerings",
+      "who": "Dieula Joseph"
     },
     {
       "item": "Offertory",
-      "who": "HTC Band"
+      "who": "HTC Bands"
     },
     {
       "item": "Doxology",
@@ -57,34 +62,35 @@
       "who": "HTC Praise Team"
     },
     {
-      "item": "Scripture",
-      "scripture": "Psalm 111:4-10",
-      "who": "SS Judythe Burton"
+      "item": "Scripture Reading",
+      "scripture": "Psalm 130:4",
+      "who": "Ismael Joseph"
     },
     {
       "item": "Morning Message from the Word",
-      "message": "You Are God’s Personal Concern",
-      "who": "Envoy Kenneth Burton"
+      "message": "Forgiveness",
+      "who": "Lt. Jean Claude Patrice"
     },
     {
-      "item": "Time of Reflection"
+      "item": "Time of Reflection",
+      "song": "Amazing love, I’m forgiven"
     },
     {
       "item": "Closing Song",
-      "number": "#795/385",
-      "song": "What A Friend We Have in Jesus",
-      "who": "SS Magrill Keto"
+      "number": "#968/534",
+      "who": "SS Montino Wright"
     },
     {
       "item": "Benediction",
-      "who": "SS Magrill Keto"
+      "who": "S.S. Amelie Louissaint"
     }
   ],
   "events": [
-    "Christmas toy applications are now available. Please see Nicole right away to sign up.",
-    "Free Flu Shot, Tuesday, December 1, 9 AM to 5 PM except 12:30-1:30. Location: Gymnasium",
-    "Saturday December 5 GNY Music and Creative Arts Christmas program. 5:30 or 7:00 PM Tickets $10",
-    "Sunday December 20, Harlem Temple Young People Christmas Play. 3 PM at Harlem Hospital Auditorium. Tickets $10 Must be paid for in advance. Can be paid for online or at the Corps"
+    "Christmas toy applications are now available. Please see the Captains to sign up.",
+    "Christmas Concert December 20th tickets $10",
+    "Harvest - November 15th",
+    "Watch Night service December 31",
+    "Annual Tea Party February 13, 2027"
   ],
   "notes": [
     {
@@ -111,6 +117,11 @@
         {
           "name": "Junior Band",
           "time": "To be announced"
+        },
+        {
+          "name": "Men & Women ministry",
+          "note": "1st and 3rd Sunday of every month",
+          "time": "1:30pm"
         }
       ]
     },
@@ -137,9 +148,7 @@
           "time": "6:30PM"
         },
         {
-          "name": "Senior Rec Program",
-          "note": "In person",
-          "time": "10 AM"
+          "name": "Senior Rec Program"
         }
       ]
     },
@@ -154,15 +163,8 @@
       ]
     },
     {
-      "heading": "Food Pantry",
-      "note": "By appointment only",
-      "items": [
-        {
-          "name": "Monday, Tuesday Thursday and Friday",
-          "note": "Beginning January 2027",
-          "time": "9:30 a.m. - 11:30 a.m."
-        }
-      ]
+      "heading": "Food pantry",
+      "items": []
     },
     {
       "heading": "Soup Kitchen",
