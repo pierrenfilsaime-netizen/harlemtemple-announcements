@@ -1,6 +1,6 @@
 {
   "_readme": "Announcements screen content. Edit this on the data branch: the screen picks it up within about 10 minutes, no Netlify publish needed. Rules: PROGRAM-UPDATES.md on main. Media paths are relative to this file (media/...).",
-  "updated": "2026-11-29",
+  "updated": "2026-12-06",
   "services": [
     {
       "name": "Sunday School",
@@ -139,19 +139,19 @@
     {
       "type": "announcement",
       "theme": "navy",
-      "start": "2026-11-29",
-      "end": "2026-11-29",
+      "start": "2026-12-06",
+      "end": "2026-12-06",
       "duration": 14,
       "kicker": "This Morning’s Message",
-      "title": "Forgiveness",
+      "title": "My Soul Magnifies",
       "rows": [
         {
           "when": "Speaker",
-          "what": "Lt. Jean Claude Patrice"
+          "what": "Captain Clifford Douglas"
         },
         {
           "when": "Scripture",
-          "what": "Psalm 130:4"
+          "what": "Luke 1:46-55"
         }
       ]
     },
@@ -184,27 +184,6 @@
       "time": "3:00 PM",
       "place": "Harlem Hospital Auditorium",
       "body": "Tickets $10. Must be paid for in advance."
-    },
-    {
-      "type": "announcement",
-      "theme": "red",
-      "date": "2026-12-01",
-      "end": "2026-12-01",
-      "kicker": "Save the Date",
-      "title": "Free Flu Shot",
-      "time": "9 AM to 5 PM, except 12:30-1:30",
-      "place": "Gymnasium"
-    },
-    {
-      "type": "announcement",
-      "theme": "navy",
-      "end": "2026-12-05",
-      "date": "2026-12-05",
-      "kicker": "Save the Date",
-      "title": "GNY Music and Creative Arts Christmas Program",
-      "time": "5:30 or 7:00 PM",
-      "place": "14th Street",
-      "body": "Tickets $10"
     },
     {
       "type": "announcement",
