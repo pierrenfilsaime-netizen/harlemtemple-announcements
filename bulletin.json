@@ -1,6 +1,6 @@
 {
   "_readme": "Sunday Bulletin (harlemtemple-announcements.netlify.app/bulletin/). Rewritten each Sunday from the Sunday program, in the program's own wording and order. Rules: PROGRAM-UPDATES.md on main.",
-  "date": "2026-11-29",
+  "date": "2026-12-06",
   "name": [
     "The Salvation Army",
     "Harlem Temple",
@@ -9,33 +9,32 @@
   "service": [
     {
       "item": "Preliminary",
-      "who": "HTC Band"
-    },
-    {
-      "item": "P&W"
+      "who": "HTC Band / P&W"
     },
     {
       "item": "Welcome and Prayer",
-      "who": "Captain Neekenson Fils-Aime"
+      "who": "Captain Neekenson Fils-Aimé"
     },
     {
       "item": "Call to Worship",
-      "who": "S.S. Jean can"
+      "who": "S.S. Prince Passi"
     },
     {
       "item": "Opening Song",
-      "number": "#662/446",
-      "song": "Solid Rock",
-      "who": "LT Andremene Patrice"
+      "number": "#118/136",
+      "song": "O Little Town of Bethlehem",
+      "who": "Lt. Jean-Claude Patrice"
     },
     {
       "item": "Prayer Period",
-      "song": "To worship you, leave",
+      "number": "#565/725",
+      "song": "All I Once Held Dear",
       "who": "Envoy Kenneth Burton"
     },
     {
-      "item": "Advent candle lighting",
-      "who": "Captain’s Fils Aime Family"
+      "item": "Candle Lighting",
+      "song": "Love",
+      "who": "Veney Family"
     },
     {
       "item": "Pastoral Prayer",
@@ -43,7 +42,7 @@
     },
     {
       "item": "World Service Offering/Tithes & Offerings",
-      "who": "Dieula Joseph"
+      "who": "Lt. Andremene Patrice"
     },
     {
       "item": "Offertory",
@@ -55,7 +54,7 @@
     },
     {
       "item": "Announcements",
-      "who": "Captain Neekenson Fils-Aime"
+      "who": "Captain Neekenson Fils-Aimé"
     },
     {
       "item": "Praise & Worship",
@@ -63,39 +62,55 @@
     },
     {
       "item": "Scripture Reading",
-      "scripture": "Psalm 130:4",
-      "who": "Ismael Joseph"
+      "scripture": "Luke 1:46-55",
+      "who": "S.S. Makomborero Rushwaya"
     },
     {
       "item": "Morning Message from the Word",
-      "message": "Forgiveness",
-      "who": "Lt. Jean Claude Patrice"
+      "message": "My Soul Magnifies",
+      "who": "Captain Clifford Douglas"
     },
     {
-      "item": "Time of Reflection",
-      "song": "Amazing love, I’m forgiven"
+      "item": "Time of Reflection"
     },
     {
       "item": "Closing Song",
-      "number": "#968/534",
-      "who": "SS Montino Wright"
+      "number": "#907/828",
+      "song": "Since Jesus Came Into My Heart",
+      "who": "Captain Jeanne-Elie Fils-Aimé"
     },
     {
       "item": "Benediction",
-      "who": "S.S. Amelie Louissaint"
+      "who": "Captain Jeanne-Elie Fils-Aimé"
     }
   ],
   "events": [
     "Christmas toy applications are now available. Please see the Captains to sign up.",
-    "Christmas Concert December 20th tickets $10",
-    "Harvest - November 15th",
-    "Watch Night service December 31",
-    "Annual Tea Party February 13, 2027"
+    "Saturday, December 19: Christmas Giveaway",
+    "Sunday, December 20: Christmas Concert. Tickets $10.",
+    "Thursday, December 31: Watch Night Service",
+    "Saturday, February 13, 2027: Annual Tea Party"
   ],
   "notes": [
     {
       "title": "Officer’s Visitation",
       "text": "The pastors have reserved Fridays to visit and pray with Soldiers. If you would like to be visited, please see one of the pastors to schedule a visitation."
+    },
+    {
+      "title": "Memory Verse for the Week",
+      "text": "“My soul doth magnify the Lord, and my spirit hath rejoiced in God my Saviour.” Luke 1:46-47 (KJV)"
+    },
+    {
+      "title": "Fact of the Week: From the Christmas Story",
+      "text": "Mary’s song in Luke 1:46-55, today’s scripture, is known as the Magnificat. The name comes from its first word in Latin, “Magnificat,” meaning “magnifies.” She sang it while carrying Jesus, months before His birth in Bethlehem."
+    },
+    {
+      "title": "Fact of the Week: From Salvation Army History",
+      "text": "The red kettle began in 1891, when Captain Joseph McFee needed a way to pay for a community Christmas meal. Remembering his days as a sailor in Liverpool, he set out an iron pot at the Oakland Ferry Landing, at the foot of Market Street, where everyone going to the ferries could see it. Our bell ringers carry on that work today."
+    },
+    {
+      "title": "Serve This Week",
+      "text": "Come to our soup kitchen to pray with our clients who need prayer."
     }
   ],
   "schedule": [
@@ -111,6 +126,10 @@
           "time": "10:00 AM"
         },
         {
+          "name": "Holiness Meeting (Worship)",
+          "time": "11:00 AM"
+        },
+        {
           "name": "Corps Cadet Class",
           "time": "To be announced"
         },
@@ -119,9 +138,9 @@
           "time": "To be announced"
         },
         {
-          "name": "Men & Women ministry",
-          "note": "1st and 3rd Sunday of every month",
-          "time": "1:30pm"
+          "name": "Men & Women Ministry",
+          "note": "1st and 3rd Sundays",
+          "time": "1:30 PM"
         }
       ]
     },
@@ -139,46 +158,50 @@
       "heading": "Wednesdays",
       "items": [
         {
+          "name": "Senior Rec Program",
+          "note": "In person",
+          "time": "10:00 AM"
+        },
+        {
           "name": "Children (Creative) & Teen Bible Study",
           "time": "6:00 PM"
         },
         {
           "name": "Adult Bible Study",
-          "note": "In Person & Zoom",
-          "time": "6:30PM"
-        },
-        {
-          "name": "Senior Rec Program"
+          "note": "In person & Zoom",
+          "time": "6:30 PM"
         }
       ]
     },
     {
-      "heading": "Friday",
+      "heading": "Fridays",
       "note": "Fall through Spring",
       "items": [
         {
           "name": "Music & Arts",
-          "time": "6:00PM-8:30 PM"
+          "time": "6:00 PM to 8:30 PM"
         }
       ]
     },
     {
-      "heading": "Food pantry",
-      "items": []
-    },
-    {
-      "heading": "Soup Kitchen",
+      "heading": "Feeding Our Neighbors",
       "items": [
         {
-          "name": "Monday to Friday",
-          "time": "11:00 a.m. - 12:30 p.m."
+          "name": "Soup Kitchen",
+          "note": "Monday to Friday",
+          "time": "11:00 AM to 12:30 PM"
+        },
+        {
+          "name": "Food Pantry",
+          "note": "By appointment only. Monday, Tuesday, Thursday and Friday, beginning January 2027",
+          "time": "9:30 AM to 11:30 AM"
         }
       ]
     }
   ],
   "pastors": [
-    "Captains Jeanne-Elie and Neekenson Fils-Aime",
-    "LTS. Andremene and Jeanclaude Patrice",
+    "Captains Jeanne-Elie and Neekenson Fils-Aimé",
+    "Lts. Andremene and Jean-Claude Patrice",
     "Envoy Kenneth Burton"
   ],
   "address": [
