@@ -1,6 +1,6 @@
 {
   "_readme": "Sunday Bulletin (harlemtemple-announcements.netlify.app/bulletin/). Rewritten each Sunday from the Sunday program, in the program's own wording and order. Rules: PROGRAM-UPDATES.md on main.",
-  "date": "2026-12-06",
+  "date": "2026-12-13",
   "name": [
     "The Salvation Army",
     "Harlem Temple",
@@ -17,28 +17,26 @@
     },
     {
       "item": "Call to Worship",
-      "who": "S.S. Prince Passi"
+      "who": "S.S. Nahiya Traore"
     },
     {
       "item": "Opening Song",
-      "number": "#118/136",
-      "song": "O Little Town of Bethlehem",
-      "who": "Lt. Jean-Claude Patrice"
+      "number": "#702",
+      "song": "Joy to the World",
+      "who": "S.S. Nicole Wright"
     },
     {
       "item": "Prayer Period",
-      "number": "#565/725",
-      "song": "All I Once Held Dear",
+      "song": "O Come Let Us Adore Him, For He Alone is Worthy, We Give You All the Glory",
       "who": "Captain Neekenson Fils-Aimé"
-    },
-    {
-      "item": "Candle Lighting",
-      "song": "Love",
-      "who": "Veney Family"
     },
     {
       "item": "Pastoral Prayer",
       "who": "Captain Neekenson Fils-Aimé"
+    },
+    {
+      "item": "Third Sunday of Advent Recognition",
+      "who": "S.S. Amy Lee"
     },
     {
       "item": "World Service Offering/Tithes & Offerings",
@@ -46,7 +44,7 @@
     },
     {
       "item": "Offertory",
-      "who": "HTC Bands"
+      "who": "HTC Band"
     },
     {
       "item": "Doxology",
@@ -62,30 +60,28 @@
     },
     {
       "item": "Scripture Reading",
-      "scripture": "Luke 1:46-55",
-      "who": "S.S. Makomborero Rushwaya"
+      "scripture": "Matthew 1:18-25, Luke 2:1-7, Romans 8:28",
+      "who": "S.S. Judythe Burton"
     },
     {
       "item": "Morning Message from the Word",
-      "message": "My Soul Magnifies",
-      "who": "Captain Clifford Douglas"
+      "message": "Joy in the Reroute",
+      "who": "Envoy Kenneth Burton"
     },
     {
       "item": "Time of Reflection"
     },
     {
       "item": "Closing Song",
-      "number": "#907/828",
-      "song": "Since Jesus Came Into My Heart",
-      "who": "Captain Jeanne-Elie Fils-Aimé"
+      "song": "Angels We Have Heard on High",
+      "who": "S.S. Magril Keto"
     },
     {
       "item": "Benediction",
-      "who": "Captain Jeanne-Elie Fils-Aimé"
+      "who": "S.S. Magril Keto"
     }
   ],
   "events": [
-    "Christmas toy applications are now available. Please see the Captains to sign up.",
     "Saturday, December 19: Christmas Giveaway",
     "Sunday, December 20: Christmas Concert. Tickets $10.",
     "Thursday, December 31: Watch Night Service",
@@ -98,15 +94,15 @@
     },
     {
       "title": "Memory Verse for the Week",
-      "text": "“My soul doth magnify the Lord, and my spirit hath rejoiced in God my Saviour.” Luke 1:46-47 (KJV)"
+      "text": "“The virgin will conceive and give birth to a son, and they will call him Immanuel” (which means “God with us”). Matthew 1:23 (NIV)"
     },
     {
       "title": "Fact of the Week: From the Christmas Story",
-      "text": "Mary’s song in Luke 1:46-55, today’s scripture, is known as the Magnificat. The name comes from its first word in Latin, “Magnificat,” meaning “magnifies.” She sang it while carrying Jesus, months before His birth in Bethlehem."
+      "text": "This week’s memory verse quotes the prophet Isaiah, who wrote it about 700 years before Jesus was born in Bethlehem (Isaiah 7:14). In 1741, George Frideric Handel set it to music in Messiah: “Behold, a virgin shall conceive, and bear a son, and shall call his name Emmanuel, God with us.”"
     },
     {
       "title": "Fact of the Week: From Salvation Army History",
-      "text": "The red kettle began in 1891, when Captain Joseph McFee needed a way to pay for a community Christmas meal. Remembering his days as a sailor in Liverpool, he set out an iron pot at the Oakland Ferry Landing, at the foot of Market Street, where everyone going to the ferries could see it. Our bell ringers carry on that work today."
+      "text": "The Angel Tree began in 1979 in Lynchburg, Virginia, when Majors Charles and Shirley White started it to give clothing and toys to children at Christmas. Each angel tag carries a child’s first name, age and Christmas wishes. The same program brings gifts to the children at our Christmas Giveaway this Saturday."
     },
     {
       "title": "Serve This Week",
