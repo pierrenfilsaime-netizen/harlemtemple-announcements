@@ -1,6 +1,6 @@
 {
   "_readme": "Announcements screen content. Edit this on the data branch: the screen picks it up within about 10 minutes, no Netlify publish needed. Rules: PROGRAM-UPDATES.md on main. Media paths are relative to this file (media/...).",
-  "updated": "2026-12-06",
+  "updated": "2026-12-13",
   "services": [
     {
       "name": "Sunday School",
@@ -139,19 +139,19 @@
     {
       "type": "announcement",
       "theme": "navy",
-      "start": "2026-12-06",
-      "end": "2026-12-06",
+      "start": "2026-12-13",
+      "end": "2026-12-13",
       "duration": 14,
       "kicker": "This Morning’s Message",
-      "title": "My Soul Magnifies",
+      "title": "Joy in the Reroute",
       "rows": [
         {
           "when": "Speaker",
-          "what": "Captain Clifford Douglas"
+          "what": "Envoy Kenneth Burton"
         },
         {
           "when": "Scripture",
-          "what": "Luke 1:46-55"
+          "what": "Matthew 1:18-25, Luke 2:1-7, Romans 8:28"
         }
       ]
     },
@@ -170,8 +170,8 @@
       "end": "2026-12-19",
       "duration": 15,
       "kicker": "Christmas Toy Distribution",
-      "title": "Applications Now Available",
-      "body": "Please see the Captains to sign up."
+      "title": "Christmas Giveaway",
+      "date": "2026-12-19"
     },
     {
       "type": "flyer",
