@@ -1,6 +1,10 @@
 {
-  "updated": "2026-12-06",
-  "from": "2026-12-02",
-  "to": "2026-12-08",
-  "people": []
+  "updated": "2026-12-13",
+  "from": "2026-12-09",
+  "to": "2026-12-15",
+  "people": [
+    { "name": "Devontae", "date": "2026-12-12" },
+    { "name": "Valerie Veney", "date": "2026-12-14" },
+    { "name": "Abilgale Nicole", "date": "2026-12-15" }
+  ]
 }
