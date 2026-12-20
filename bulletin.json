@@ -1,6 +1,6 @@
 {
   "_readme": "Sunday Bulletin (harlemtemple-announcements.netlify.app/bulletin/). Rewritten each Sunday from the Sunday program, in the program's own wording and order. Rules: PROGRAM-UPDATES.md on main.",
-  "date": "2026-12-13",
+  "date": "2026-12-20",
   "name": [
     "The Salvation Army",
     "Harlem Temple",
@@ -17,31 +17,32 @@
     },
     {
       "item": "Call to Worship",
-      "who": "S.S. Nahiya Traore"
+      "who": "Fred Mbesi"
     },
     {
       "item": "Opening Song",
-      "number": "#113/87",
-      "song": "Joy to the World",
-      "who": "S.S. Nicole Wright"
+      "number": "#100",
+      "song": "Angels, from the Realms of Glory",
+      "who": "S.S. Dorcas Bethel"
     },
     {
       "item": "Prayer Period",
-      "song": "O Come Let Us Adore Him, For He Alone is Worthy, We Give You All the Glory",
-      "who": "Captain Neekenson Fils-Aimé"
-    },
-    {
-      "item": "Pastoral Prayer",
-      "who": "Captain Neekenson Fils-Aimé"
+      "number": "#116",
+      "song": "O Come, All Ye Faithful",
+      "who": "Envoy Kenneth Burton"
     },
     {
       "item": "Candle Lighting",
-      "song": "Joy",
-      "who": "S.S. Amy Lee and S.S. Rue Majuru"
+      "song": "Peace",
+      "who": "S.S. Denise Walls and S.S. Dorcas Bethel"
+    },
+    {
+      "item": "Pastoral Prayer",
+      "who": "Envoy Kenneth Burton"
     },
     {
       "item": "World Service Offering/Tithes & Offerings",
-      "who": "Lt. Andremene Patrice"
+      "who": "S.S. Jean Cain"
     },
     {
       "item": "Offertory",
@@ -61,30 +62,30 @@
     },
     {
       "item": "Scripture Reading",
-      "scripture": "Matthew 1:18-25, Luke 2:1-7, Romans 8:28",
-      "who": "S.S. Judythe Burton"
+      "scripture": "Luke 2:8-20",
+      "who": "CSM Glenn Samuel"
     },
     {
       "item": "Morning Message from the Word",
-      "message": "Joy in the Reroute",
-      "who": "Envoy Kenneth Burton"
+      "message": "The Angels’ Song of Glory",
+      "who": "Captain Neekenson Fils-Aimé"
     },
     {
       "item": "Time of Reflection"
     },
     {
       "item": "Closing Song",
-      "song": "Angels We Have Heard on High",
-      "who": "S.S. Magril Keto"
+      "number": "#106",
+      "song": "Go, Tell It on the Mountain",
+      "who": "Captain Jeanne-Elie Fils-Aimé"
     },
     {
       "item": "Benediction",
-      "who": "S.S. Magril Keto"
+      "who": "Captain Jeanne-Elie Fils-Aimé"
     }
   ],
   "events": [
-    "Saturday, December 19: Christmas Giveaway",
-    "Sunday, December 20: Christmas Concert. Tickets $10.",
+    "Today, December 20: Christmas Concert, 3:00 PM, Harlem Temple, 540 Lenox Ave. Tickets $10.",
     "Thursday, December 31: Watch Night Service",
     "Saturday, February 13, 2027: Annual Tea Party"
   ],
@@ -99,15 +100,15 @@
     },
     {
       "title": "Memory Verse for the Week",
-      "text": "“The virgin will conceive and give birth to a son, and they will call him Immanuel” (which means “God with us”). Matthew 1:23 (NIV)"
+      "text": "“Glory to God in the highest heaven, and on earth peace to those on whom his favor rests.” Luke 2:14 (NIV)"
     },
     {
       "title": "Fact of the Week: From the Christmas Story",
-      "text": "This week’s memory verse quotes the prophet Isaiah, who wrote it about 700 years before Jesus was born in Bethlehem (Isaiah 7:14). In 1741, George Frideric Handel set it to music in Messiah: “Behold, a virgin shall conceive, and bear a son, and shall call his name Emmanuel, God with us.”"
+      "text": "The angels’ song in Luke 2:14, today’s scripture, begins in Latin with the words “Gloria in excelsis Deo,” meaning “Glory to God in the highest.” Christians have sung those words for centuries, and they are the refrain of the carol “Angels We Have Heard on High.”"
     },
     {
       "title": "Fact of the Week: From Salvation Army History",
-      "text": "The Angel Tree began in 1979 in Lynchburg, Virginia, when Majors Charles and Shirley White started it to give clothing and toys to children at Christmas. Each angel tag carries a child’s first name, age and Christmas wishes. The same program brings gifts to the children at our Christmas Giveaway this Saturday."
+      "text": "In the early 1900s, The Salvation Army served Christmas dinner to more than 3,000 people at the old Madison Square Garden, at Madison Avenue and 26th Street here in New York, and gave out thousands more dinners to take home. Our soup kitchen carries on that table today."
     },
     {
       "title": "Serve This Week",

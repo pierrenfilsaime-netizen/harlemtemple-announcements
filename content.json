@@ -1,6 +1,6 @@
 {
   "_readme": "Announcements screen content. Edit this on the data branch: the screen picks it up within about 10 minutes, no Netlify publish needed. Rules: PROGRAM-UPDATES.md on main. Media paths are relative to this file (media/...).",
-  "updated": "2026-12-13",
+  "updated": "2026-12-20",
   "services": [
     {
       "name": "Sunday School",
@@ -139,19 +139,19 @@
     {
       "type": "announcement",
       "theme": "navy",
-      "start": "2026-12-13",
-      "end": "2026-12-13",
+      "start": "2026-12-20",
+      "end": "2026-12-20",
       "duration": 14,
       "kicker": "This Morning’s Message",
-      "title": "Joy in the Reroute",
+      "title": "The Angels’ Song of Glory",
       "rows": [
         {
           "when": "Speaker",
-          "what": "Envoy Kenneth Burton"
+          "what": "Captain Neekenson Fils-Aimé"
         },
         {
           "when": "Scripture",
-          "what": "Matthew 1:18-25, Luke 2:1-7, Romans 8:28"
+          "what": "Luke 2:8-20"
         }
       ]
     },
