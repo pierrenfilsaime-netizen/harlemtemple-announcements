@@ -197,8 +197,9 @@
       "theme": "navy",
       "end": "2026-12-31",
       "date": "2026-12-31",
-      "kicker": "Save the Date",
-      "title": "Watch Night Service"
+      "kicker": "Announcement Update",
+      "title": "Watch Night Service Canceled",
+      "body": "The Watch Night Service on Thursday, December 31 will be canceled. We apologize."
     },
     {
       "type": "flyer",
